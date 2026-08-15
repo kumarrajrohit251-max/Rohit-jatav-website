@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+    <!--<link rel="stylesheet" type="text/css" href="style.css">-->
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>This is a simple HTML template for a website.</p>
+
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="table.html">about</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>This is a brief introduction about myself.</p>
+            <button onclick="showMessage()">Click Me</button>
+            <p id="message"></p>
+            </section>
+
+        </section id="about">
+        <h2>About Me</h2>
+        <p>Email: kumarrajrohit@gmail.com</p>
+    </main>
+    <footer>
+        <p>&copy; 2024 My Website. All rights reserved.</p>
+    </footer>
+    <!--javascript-->
+    <script src="script.js"></script>
+    <style class="css">
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #614c4c;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            color: #fff;
+            font-size: 24px;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 20px;
+        }
+        section h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #333;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #555;
+        }
+        #message {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+    <script class="js">
+        function showMessage() {
+            document.getElementById('message').innerText = 'Hello, welcome to my website!';
+        }
+    </script>
+    
+        
+        
+</head>
+<body>
+
+</body>
+</html>
